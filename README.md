@@ -1,6 +1,6 @@
 # Effectiveness of Social Media Marketing on Brand Awareness and Purchase Intention Among Q-Commerce Consumers
 
-MBA Master Thesis submitted to **Dr. Manmohan Singh Bengaluru City University** (affiliated with **M.P. Birla Institute of Management, Bengaluru**, 2024–2026) under the guidance of **Dr. Sumithra Sreenath**, with organizational study support from **Slikk**[cite: 3, 4, 21].
+MBA Master Thesis submitted to **Dr. Manmohan Singh Bengaluru City University** (affiliated with **M.P. Birla Institute of Management, Bengaluru**, 2024–2026) under the guidance of **Dr. Sumithra Sreenath**
 
 ## Overview
 An empirical quantitative study examining how five Social Media Marketing Activities (SMMAs)—**Entertainment (ENT)**, **Interaction (INT)**, **Trendiness (TRE)**, **Customization (CUS)**, and **Word of Mouth (WOM)**—influence **Brand Awareness (BA)** and **Purchase Intention (PI)** among Quick-Commerce (Q-commerce) consumers in Bengaluru, with **Brand Awareness** tested as a mediating construct[cite: 13, 45, 98].
