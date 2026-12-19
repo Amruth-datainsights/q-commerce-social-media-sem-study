@@ -1,17 +1,42 @@
-# Effectiveness of Social Media Marketing on Brand Awareness and Purchase Intention Among Q-Commerce Consumers
+# Effectiveness of Social Media Marketing on Brand Awareness and Purchase Intention
 
-MBA Master Thesis submitted to **Dr. Manmohan Singh Bengaluru City University** (affiliated with **M.P. Birla Institute of Management, Bengaluru**, 2024–2026) under the guidance of **Dr. Sumithra Sreenath**
-
+Master of Business Administration (MBA) dissertation repository for **Amruth Sagar M** (`P18ET24M015036`), submitted to **M. P. Birla Institute of Management (MPBIM)**, affiliated with **Dr. Manmohan Singh Bengaluru City University** (2024–2026)
 ## Overview
-An empirical quantitative study examining how five Social Media Marketing Activities (SMMAs)—**Entertainment (ENT)**, **Interaction (INT)**, **Trendiness (TRE)**, **Customization (CUS)**, and **Word of Mouth (WOM)**—influence **Brand Awareness (BA)** and **Purchase Intention (PI)** among Quick-Commerce (Q-commerce) consumers in Bengaluru, with **Brand Awareness** tested as a mediating construct[cite: 13, 45, 98].
 
-## Key Highlights & Metrics
-* **Sample & Scope:** **320** valid Q-commerce consumer responses (ages 18+, Bengaluru / Whitefield focus; **44.69%** aged 18–24; **45.94%** weekly users; **Blinkit** at **35.63%** and **Zepto** at **30.31%** top platforms) collected via a **35-item** 5-point Likert questionnaire[cite: 51, 55, 56, 118].
-* **Reliability & Factor Structure:** Overall Cronbach's alpha **0.935** (constructs **0.868–0.906**), KMO **0.927** ($\chi^2 = 6405.770, p < 0.001$), **7** factors extracted explaining **61.25%** of total variance in EFA, and CFA loadings from **0.710 to 0.854** with strong model fit ($\text{CFI} = 1.000, \text{TLI} = 1.001, \text{SRMR} = 0.034$)[cite: 76, 78, 82, 84, 118].
-* **SEM & Mediation Results:** **6 of 11** direct paths supported; model explains **28.0%** of variance in Brand Awareness ($R^2 = 0.280$) and **48.5%** of variance in Purchase Intention ($R^2 = 0.485$)[cite: 109, 110]. **Word of Mouth** is the strongest direct predictor of Purchase Intention ($\beta = 0.337, p < 0.001$) and Brand Awareness ($\beta = 0.261, p = 0.001$), with significant indirect mediation via Brand Awareness for **WOM** ($\beta = 0.071, p = 0.005$) and **Trendiness** ($\beta = 0.058, p = 0.012$)[cite: 112, 117].
+This study empirically investigates how five dimensions of **Social Media Marketing Activities (SMMAs)**—Entertainment (`ENT`), Interaction (`INT`), Trendiness (`TRE`), Customization (`CUS`), and Word of Mouth (`WOM`)—influence **Brand Awareness (`BA`)** and **Purchase Intention (`PI`)** among Quick-Commerce (Q-commerce) consumers in Bengaluru (primarily Whitefield and surrounding areas), evaluating Brand Awareness as a mediating variable.
 
-## Tools Used
-* **Microsoft Excel**, **Power BI**, **JASP**, and **RStudio**[cite: 59]
+- **Sample Size:** $N = 320$ valid respondents (aged 18+, 95% confidence level, ~5.5% margin of error)
+- **Data Collection:** Structured 5-point Likert questionnaire (35 construct items across 7 latent variables) via Google Forms
+- **Analytical Stack:** Microsoft Excel, Power BI, JASP, and RStudio (EFA, CFA, SEM, mediation analysis, multiple linear regression)
+- **Turnitin Similarity Report (in document):** 20% overall similarity (106 pages, 25,325 words, submitted Sep 15, 2026)
 
-## Full Thesis Report
-* See the full thesis PDF uploaded in this repository (`Emperical Investigation of SMM Effectiveness Among Q-Commerce Users.pdf`)[cite: 3].
+## Key Sample Highlights
+
+- **Demographics:** 64.06% Male (205), 35.94% Female (115); 44.69% aged 18–24 (143), 32.50% aged 25–34 (104)
+- **Usage Frequency:** 45.94% Weekly (147), 25.94% Daily (83)
+- **Most Used Platforms:** Blinkit (35.63%), Zepto (30.31%), Swiggy Instamart (15.94%), BigBasket (13.13%), Others (5.00%)
+
+## Measurement & Model Fit Summary
+
+- **Reliability:** Overall Cronbach's $\alpha = 0.9350$ (35 items); construct $\alpha$ and McDonald's $\omega$ between `0.8683` and `0.9055`
+- **EFA:** $\text{KMO} = 0.927$, Bartlett's $\chi^2 = 6405.770$ ($df = 595$, $p < 0.001$), 7 factors explaining **61.25%** of total variance
+- **CFA / SEM Fit:** $\chi^2 = 532.21$ ($df = 539$, $p = 0.574$), $\text{CFI} = 1.000$, $\text{TLI} = 1.001$, $\text{NFI} = 0.9204$, $\text{RMSEA} = 0.000$, $\text{SRMR} = 0.03408$
+- **Convergent & Discriminant Validity:** All $\text{AVE} \in [0.5699, 0.6577]$; all $\text{HTMT} \in [0.3275, 0.5974]$
+- **Explained Variance ($R^2$):** Brand Awareness = **28.0%**, Purchase Intention = **48.5%**
+
+## Key Findings
+
+- **Direct SEM Hypotheses:** **6 of 11** supported:
+  - Predictors of Brand Awareness: `WOM` ($\beta = 0.261, p = 0.001$), `TRE` ($\beta = 0.216, p = 0.004$), `CUS` ($\beta = 0.124, p = 0.048$)
+  - Direct predictors of Purchase Intention: `WOM` ($\beta = 0.337, p < 0.001$), `BA` ($\beta = 0.255, p < 0.001$), `ENT` ($\beta = 0.150, p = 0.016$)
+  - `INT` did not show significant direct effects on either `BA` or `PI`.
+- **Mediation Hypotheses:** **2 of 5** supported (selective mediation via Brand Awareness):
+  - `TRE -> BA -> PI` ($\beta = 0.058, p = 0.012$)
+  - `WOM -> BA -> PI` ($\beta = 0.071, p = 0.005$)
+
+## Repository Contents (Suggested Structure)
+
+```text
+.
+├── README.md
+├── Emperical Investigation of SMM Effectiveness Among Q-Commerce Users.pdf         # Full thesis report, appendices, questionnaire, and Turnitin pages
